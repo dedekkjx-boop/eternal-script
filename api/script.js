@@ -6,7 +6,7 @@ export default function handler(req, res) {
   }
 
   const script = `
-loadstring(game:HttpGet'https://pastefy.app/VmAxMwrW/raw')()
+loadstring(game:HttpGet'https://raw.githubusercontent.com/dedekkjx-boop/Teste/refs/heads/main/ETERNAL_HUB_newinterface2.lua')()
 `;
 
   res.setHeader("Content-Type", "text/plain");
